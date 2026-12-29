@@ -3,7 +3,7 @@
 "id": "cn-01",
 "num": "1",
 "group": "Колоды Clozemaster",
-"group_desc": "Ровно те предложения, что в коллекциях Connectors, Prefix verbs, Affald и Speech blocks, в том же порядке, что выпадают новыми. DA → RU → DA медленно.",
+"group_desc": "Ровно те предложения, что в коллекциях Connectors, Prefix verbs, Affald, Speech blocks и Retning og sted, в том же порядке, что выпадают новыми. DA → RU → DA медленно.",
 "label": "Связки · вся колода (65)",
 "desc": "i henhold til … i hvert fald, faktisk — 63 связки, по одному бытовому предложению",
 "week": "1",
@@ -49,6 +49,16 @@
 "week": "5",
 "count": 40,
 "dur": 687
+},
+{
+"id": "re-01",
+"num": "6",
+"group": "Колоды Clozemaster",
+"label": "Направления и места · Retning og sted (114)",
+"desc": "ned и nede, op и oppe, herhen и derfra, положи и лежит, под, над и рядом, дорога, «с той стороны», «из-под»",
+"week": "6",
+"count": 114,
+"dur": 1742
 },
 {
 "id": "uge45",
