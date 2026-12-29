@@ -3,7 +3,7 @@
 "id": "cn-01",
 "num": "1",
 "group": "Колоды Clozemaster",
-"group_desc": "Ровно те предложения, что в коллекциях Connectors, Prefix verbs и Affald, в том же порядке, что выпадают новыми. DA → RU → DA медленно.",
+"group_desc": "Ровно те предложения, что в коллекциях Connectors, Prefix verbs, Affald и Speech blocks, в том же порядке, что выпадают новыми. DA → RU → DA медленно.",
 "label": "Связки · вся колода (65)",
 "desc": "i henhold til … i hvert fald, faktisk — 63 связки, по одному бытовому предложению",
 "week": "1",
@@ -39,6 +39,16 @@
 "week": "4",
 "count": 149,
 "dur": 2930
+},
+{
+"id": "sb-01",
+"num": "5",
+"group": "Колоды Clozemaster",
+"label": "Разговорные фразы · Speech blocks (40)",
+"desc": "har lyst til, har brug for, er nødt til at, plejer at, er ved at, det kommer an på, glæder mig til … så vidt jeg ved",
+"week": "5",
+"count": 40,
+"dur": 687
 },
 {
 "id": "uge45",
